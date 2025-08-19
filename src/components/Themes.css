@@ -1,0 +1,337 @@
+.themes-section {
+  padding: 4rem 0;
+  background: var(--gray-50);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--gray-900);
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--gray-600);
+  margin-bottom: 3rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.themes-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.theme-card {
+  background: var(--white);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid var(--gray-200);
+}
+
+.theme-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-xl);
+}
+
+.theme-card.expanded {
+  border-color: var(--primary-blue);
+  box-shadow: var(--shadow-xl);
+}
+
+.theme-header {
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-light) 100%);
+  color: var(--white);
+  padding: 2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.theme-header:hover {
+  background: linear-gradient(135deg, var(--primary-blue-dark) 0%, var(--primary-blue) 100%);
+}
+
+.theme-header-content {
+  flex: 1;
+}
+
+.theme-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.theme-main-title h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  color: var(--white);
+}
+
+.theme-subtitle {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin: 0 0 1rem 0;
+  color: var(--white);
+  opacity: 0.9;
+}
+
+.theme-description-preview p {
+  font-size: 1rem;
+  margin: 0;
+  color: var(--white);
+  opacity: 0.95;
+  line-height: 1.5;
+}
+
+.theme-toggle {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  margin-left: 1rem;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+}
+
+.theme-details {
+  padding: 2rem;
+  background: var(--white);
+  display: none;
+}
+
+.theme-card.expanded .theme-details {
+  display: block;
+}
+
+.theme-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.theme-speakers h4,
+.theme-highlights h4 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: var(--gray-900);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.theme-speakers h4 svg,
+.theme-highlights h4 svg {
+  color: var(--primary-blue);
+}
+
+.speakers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.speaker-item {
+  background: var(--gray-50);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--gray-200);
+  transition: all 0.3s ease;
+}
+
+.speaker-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-blue);
+}
+
+.speaker-image {
+  margin-bottom: 0.75rem;
+  display: flex;
+  justify-content: center;
+}
+
+.image-placeholder {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--accent-green) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.speaker-info h5 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+  color: var(--gray-900);
+  text-align: center;
+}
+
+.speaker-info p {
+  font-size: 0.85rem;
+  margin: 0;
+  color: var(--gray-600);
+  text-align: center;
+}
+
+.highlights-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: var(--gray-50);
+  border-radius: 0.5rem;
+  border-left: 3px solid var(--primary-blue);
+  transition: all 0.3s ease;
+}
+
+.highlight-item:hover {
+  background: var(--gray-100);
+  transform: translateX(4px);
+}
+
+.highlight-bullet {
+  color: var(--primary-blue);
+  font-weight: 700;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.highlight-item span:last-child {
+  color: var(--gray-700);
+  line-height: 1.5;
+}
+
+@media (min-width: 769px) {
+  .theme-card {
+    border-color: var(--primary-blue);
+    box-shadow: var(--shadow-xl);
+  }
+  
+  .theme-card .theme-details {
+    max-height: none;
+    padding: 2rem;
+    background: var(--gray-50);
+  }
+  
+  .theme-toggle {
+    display: none;
+  }
+  
+  .theme-header {
+    cursor: default;
+  }
+  
+  .theme-header:hover {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-light) 100%);
+  }
+}
+
+@media (max-width: 768px) {
+  .theme-content-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .speakers-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+  
+  .theme-header {
+    padding: 1.5rem;
+  }
+  
+  .theme-main-title h3 {
+    font-size: 1.5rem;
+  }
+  
+  .theme-subtitle {
+    font-size: 1rem;
+  }
+  
+  .theme-details {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .theme-header {
+    padding: 1rem;
+  }
+  
+  .theme-main-title h3 {
+    font-size: 1.3rem;
+  }
+  
+  .theme-subtitle {
+    font-size: 0.9rem;
+  }
+  
+  .theme-description-preview p {
+    font-size: 0.9rem;
+  }
+  
+  .theme-details {
+    padding: 1rem;
+  }
+  
+  .speakers-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .speaker-item {
+    padding: 0.75rem;
+  }
+  
+  .image-placeholder {
+    width: 50px;
+    height: 50px;
+    font-size: 1rem;
+  }
+} 

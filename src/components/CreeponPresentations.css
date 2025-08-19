@@ -1,0 +1,132 @@
+.creepon-section {
+  background: var(--gray-50);
+}
+
+.creepon-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.creepon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.creepon-card {
+  background: var(--white);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.creepon-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--accent-green);
+}
+
+.creepon-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--accent-green) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 3rem;
+}
+
+.creepon-content-inner {
+  padding: 2rem;
+}
+
+.creepon-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--gray-900);
+  margin-bottom: 1rem;
+}
+
+.creepon-description {
+  color: var(--gray-600);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.creepon-features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+}
+
+.creepon-features li {
+  color: var(--gray-700);
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--gray-200);
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.creepon-features li:before {
+  content: "✓";
+  color: var(--accent-green);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.creepon-features li:last-child {
+  border-bottom: none;
+}
+
+.creepon-cta {
+  text-align: center;
+}
+
+.creepon-btn {
+  background: linear-gradient(135deg, var(--accent-green) 0%, var(--accent-green-light) 100%);
+  color: var(--white);
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-md);
+}
+
+.creepon-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 768px) {
+  .creepon-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .creepon-content-inner {
+    padding: 1.5rem;
+  }
+  
+  .creepon-title {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .creepon-content-inner {
+    padding: 1rem;
+  }
+  
+  .creepon-image {
+    height: 150px;
+    font-size: 2rem;
+  }
+} 
